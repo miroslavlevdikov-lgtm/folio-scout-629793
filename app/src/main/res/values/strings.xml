@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hjvll_app_name">Folio Scout</string>
+
+    <!-- shared -->
+    <string name="hjvll_price">£%1$.2f</string>
+
+    <!-- top bar titles -->
+    <string name="hjvll_top_bar_home_title">Folio Scout</string>
+    <string name="hjvll_top_bar_cart_title">Your Basket</string>
+    <string name="hjvll_top_bar_checkout_title">Complete Your Order</string>
+    <string name="hjvll_top_bar_orders_title">Order History</string>
+    <string name="hjvll_top_bar_settings_title">Settings</string>
+    <string name="hjvll_top_bar_product_details_title">Item Details</string>
+
+    <!-- bottom bar navigation item titles -->
+    <string name="hjvll_bottom_bar_nav_item_home_title">Discover</string>
+    <string name="hjvll_bottom_bar_nav_item_cart_title">Basket</string>
+    <string name="hjvll_bottom_bar_nav_item_orders_title">Orders</string>
+    <string name="hjvll_bottom_bar_nav_item_settings_title">Settings</string>
+
+    <!-- onboarding screen -->
+    <string name="hjvll_page_1_title">Handpicked Journals &amp; Notebooks</string>
+    <string name="hjvll_page_2_title">Craft Kits for Creative Minds</string>
+    <string name="hjvll_page_3_title">Artisan Gifts Worth Giving</string>
+    <string name="hjvll_page_4_title">Order Today, Collect Tomorrow</string>
+    <string name="hjvll_page_1_description">Every journal in our collection is chosen for paper quality, binding craft, and tactile joy — curated by makers who write every day.</string>
+    <string name="hjvll_page_2_description">From brush lettering to wax sealing, our kits include everything for a satisfying creative session. Open the box and begin.</string>
+    <string name="hjvll_page_3_description">Thoughtfully made paper goods and keepsakes that turn any occasion into a memory. Each piece is packaged with care.</string>
+    <string name="hjvll_page_4_description">Browse the full scout selection, add pieces to your basket, and place your order in minutes. Ready for collection at our next market.</string>
+    <string name="hjvll_next_button_title">Continue</string>
+    <string name="hjvll_start_button_title">Start Exploring</string>
+    <string name="hjvll_skip_button_title">Skip</string>
+
+    <!-- home/products screen -->
+    <string name="hjvll_products_state_empty_primary_text">Nothing here yet — check back soon</string>
+    <string name="hjvll_category_journals_notebooks">Journals</string>
+    <string name="hjvll_category_craft_kits">Craft Kits</string>
+    <string name="hjvll_category_artisan_gifts">Artisan Gifts</string>
+    <string name="hjvll_category_paper_goods">Paper Goods</string>
+    <string name="hjvll_category_desk_essentials">Desk Essentials</string>
+
+    <!-- product details screen -->
+    <string name="hjvll_product_details_state_empty_primary_text">Item information unavailable</string>
+    <string name="hjvll_product_image_description">Product image</string>
+    <string name="hjvll_button_add_to_cart_label">Add to Basket</string>
+
+    <!-- cart screen -->
+    <string name="hjvll_cart_state_empty_primary_text">Your basket is empty — start discovering!</string>
+    <string name="hjvll_button_place_order_label">Proceed to Checkout · £%1$.2f</string>
+    <string name="hjvll_increase_quantity_icon_description">Increase quantity</string>
+    <string name="hjvll_decrease_quantity_icon_description">Decrease quantity</string>
+    <string name="hjvll_delete_item_icon_description">Remove item</string>
+
+    <!-- orders screen -->
+    <string name="hjvll_orders_state_empty_primary_text">No orders yet</string>
+    <string name="hjvll_order_number">Order #%1$s</string>
+    <string name="hjvll_order_customer">Placed by: %1$s %2$s</string>
+
+    <!-- checkout screen -->
+    <string name="hjvll_checkout_text_field_first_name">First Name</string>
+    <string name="hjvll_checkout_text_field_last_name">Last Name</string>
+    <string name="hjvll_checkout_text_field_email">Email Address</string>
+    <string name="hjvll_button_confirm_order_label">Confirm Order</string>
+
+    <!-- checkout dialog -->
+    <string name="hjvll_checkout_dialog_title">Order Confirmed!</string>
+    <string name="hjvll_checkout_dialog_order_number">Order #%1$s</string>
+    <string name="hjvll_checkout_dialog_processing_message">Your order is confirmed and will be ready for collection at the Folio Scout market stand within 24 hours.</string>
+
+    <!-- settings screen -->
+    <string name="hjvll_settings_screen_company_label">Company</string>
+    <string name="hjvll_settings_screen_version_label">Version</string>
+    <string name="hjvll_settings_screen_customer_support_label">Customer Support</string>
+    <string name="hjvll_company_name">Folio Scout Ltd.</string>
+    <string name="hjvll_app_version">1.0.0</string>
+    <string name="hjvll_customer_support_link">https://folioscout.co</string>
+
+    <!-- clear cart dialog -->
+    <string name="hjvll_clear_cart_dialog_title">Clear basket?</string>
+    <string name="hjvll_clear_card_dialog_text">Are you sure you want to remove all items from your basket?</string>
+    <string name="hjvll_button_confirm_clear_cart_title">Clear All</string>
+    <string name="hjvll_button_cancel_clear_cart_title">Keep Items</string>
+</resources>
