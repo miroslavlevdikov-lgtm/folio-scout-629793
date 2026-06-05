@@ -59,26 +59,29 @@ fun AppBottomBar(
                             Icon(
                                 imageVector = item.icon,
                                 contentDescription = stringResource(item.titleRes),
-                                modifier = Modifier.size(25.dp)
+                                modifier = Modifier.size(28.dp)
                             )
                         }
                     } else {
                         Icon(
                             imageVector = item.icon,
                             contentDescription = stringResource(item.titleRes),
-                            modifier = Modifier.size(25.dp)
+                            modifier = Modifier.size(28.dp)
                         )
                     }
                 },
 
                 label = {
-                    Text(text = stringResource(item.titleRes))
+                    Text(
+                        text = stringResource(item.titleRes),
+                        style = MaterialTheme.typography.labelSmall
+                    )
                 },
 
                 colors = NavigationBarItemDefaults.colors(
                     selectedIconColor = MaterialTheme.colorScheme.onPrimary,
                     selectedTextColor = MaterialTheme.colorScheme.onPrimary,
-                    indicatorColor = Color.Transparent,
+                    indicatorColor = MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.3f),
                     unselectedIconColor = MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.5f),
                     unselectedTextColor = MaterialTheme.colorScheme.onPrimary.copy(alpha = 0.5f),
                 )

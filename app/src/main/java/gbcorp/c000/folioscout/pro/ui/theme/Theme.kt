@@ -22,12 +22,14 @@ val HeadingFamily = FontFamily(Font(GoogleFont("Cormorant Garamond"), provider, 
 val BodyFamily = FontFamily(Font(GoogleFont("Montserrat"), provider, weight = FontWeight.Normal))
 
 val AppTypography = Typography(
-    displayLarge   = TextStyle(fontFamily = HeadingFamily, fontWeight = FontWeight.ExtraBold,  fontSize = 36.sp),
+    displayLarge   = TextStyle(fontFamily = HeadingFamily, fontWeight = FontWeight.ExtraBold,  fontSize = 36.sp, letterSpacing = (-0.5).sp),
     headlineMedium = TextStyle(fontFamily = HeadingFamily, fontWeight = FontWeight.Bold,       fontSize = 26.sp),
     titleLarge     = TextStyle(fontFamily = HeadingFamily, fontWeight = FontWeight.Bold,       fontSize = 22.sp),
+    titleMedium    = TextStyle(fontFamily = HeadingFamily, fontWeight = FontWeight.SemiBold,   fontSize = 18.sp),
     bodyLarge      = TextStyle(fontFamily = BodyFamily,    fontWeight = FontWeight.Normal,     fontSize = 16.sp),
     bodyMedium     = TextStyle(fontFamily = BodyFamily,    fontWeight = FontWeight.Normal,     fontSize = 13.sp),
-    labelSmall     = TextStyle(fontFamily = BodyFamily,    fontWeight = FontWeight.Medium,     fontSize = 10.sp),
+    labelLarge     = TextStyle(fontFamily = BodyFamily,    fontWeight = FontWeight.SemiBold,   fontSize = 13.sp, letterSpacing = 1.5.sp),
+    labelSmall     = TextStyle(fontFamily = BodyFamily,    fontWeight = FontWeight.Medium,     fontSize = 10.sp, letterSpacing = 0.5.sp),
 )
 
 @Composable
